@@ -12,9 +12,11 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - run: npm ci
       - run: npm run build --if-present
-      - name: Deploy staging 🚀
+      - name: Deploy production 🚀
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           token: ${{ secrets.DEPLOY_PROD }}
