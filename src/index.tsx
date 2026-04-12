@@ -3,7 +3,7 @@ import { render } from 'preact';
 import './style.css';
 
 export function App() {
-	const name = "[name]";
+	const name = "Flemming";
 	return (
 		<div
 			class="app"
