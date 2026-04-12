@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-
+      packages: read
     steps:
       - uses: actions/checkout@v6
       - name: Setup .npmrc file to install from GitHub Packages
