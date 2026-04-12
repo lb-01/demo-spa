@@ -9,6 +9,7 @@
 		"preview": "vite preview"
 	},
 	"dependencies": {
+		"@lb-01/demo-calculator": "^1.0.0",
 		"preact": "^10.26.9"
 	},
 	"devDependencies": {
